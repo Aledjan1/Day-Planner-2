@@ -58,3 +58,7 @@ conditions without using multiple if...else statements.
 
 Created by [aledjan1](https://github.com/aledjan1)
 as part of my JavaScript learning journey.
+
+## Demo link
+
+https://aledjan1.github.io/Day-Planner-2/
